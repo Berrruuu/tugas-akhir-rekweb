@@ -1,0 +1,90 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #f3f4f6;
+  font-family: Arial, sans-serif;
+  color: #111827;
+}
+
+/* === LAYOUT === */
+.layout {
+  max-width: 1200px;
+  margin: 2px;
+  padding-left: 430px;
+  padding-bottom: px;
+}
+
+/* === HEADER === */
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: white;
+  padding: 16px 20px;
+  border-radius: 10px;
+  margin-bottom: 16px;
+}
+
+.logout {
+  background: #ef4444;
+  color: white;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+/* === NAV === */
+.nav {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 16px;
+}
+
+.nav button {
+  padding: 8px 16px;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+  background: #e5e7eb;
+}
+
+.nav .active {
+  background: #2563eb;
+  color: white;
+}
+
+/* === CONTENT === */
+.content {
+  background: white;
+  padding: 24px;
+  border-radius: 10px;
+}
+
+/* === FORM & TABLE FIX === */
+input {
+  background: white;
+  color: #111827;
+}
+
+::placeholder {
+  color: #9ca3af;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.content {
+  display: flex;
+  justify-content: center;   /* ⬅️ PAKSA KE TENGAH */
+}
+
+.content-center {
+  width: 100%;
+  max-width: 1920px;         /* ⬅️ BATAS LEBAR */
+}
